@@ -3,80 +3,50 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>꿈 기록 (6탄) — 공룡 역사관</title>
-<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<title>ibeomhyeon — 작품 목록</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
-  :root{--navy:#1f2a44;--blue:#3d5a8a;--paper:#f4f1ec;--ink:#2b2f3a;--muted:#7a7f8c;--red:#c62828;}
+  :root{--navy:#1f2a44;--paper:#f4f1ec;--ink:#2b2f3a;--muted:#7a7f8c;}
   *{box-sizing:border-box}
-  body{margin:0;background:var(--paper);color:var(--ink);font-family:Pretendard,"Noto Sans KR",sans-serif;line-height:1.7}
-  header{background:linear-gradient(180deg,#0f1729 0%,#1f2a44 60%,#2e4470 100%);color:#fff;padding:96px 24px 80px;text-align:center}
-  header .eyebrow{letter-spacing:.3em;font-size:13px;color:#9fb3d9}
-  header h1{margin:12px 0 8px;font-size:clamp(34px,6vw,56px);letter-spacing:.04em}
-  header p{margin:0;color:#c9d4ea;font-size:17px}
-  header .q{margin-top:28px;font-style:italic;color:#e6ecf7}
-  main{max-width:960px;margin:0 auto;padding:56px 20px 80px}
-  section{margin-bottom:64px}
-  h2{font-size:24px;color:var(--navy);border-left:5px solid var(--navy);padding-left:12px;margin:0 0 20px}
-  .tone{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-  .tone div{border-radius:12px;padding:18px;color:#fff;font-size:15px}
-  .tone b{display:block;font-size:17px;margin-bottom:4px}
-  .t1{background:#6b6f78}.t2{background:#3d5a8a}.t3{background:#111}
-  figure{margin:0;background:#fff;border-radius:16px;padding:12px;box-shadow:0 6px 24px rgba(31,42,68,.08)}
-  figure img{width:100%;height:auto;display:block;border-radius:10px}
-  .music{background:#fff;border-radius:16px;padding:24px;box-shadow:0 6px 24px rgba(31,42,68,.08)}
-  .music audio{width:100%;margin:12px 0 16px}
-  table{width:100%;border-collapse:collapse;font-size:15px}
-  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #e6e2da;vertical-align:top}
-  th{color:var(--muted);font-weight:600}
-  .note{color:var(--muted);font-size:14px}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Pretendard,"Noto Sans KR",sans-serif}
+  header{max-width:1040px;margin:0 auto;padding:72px 20px 32px}
+  header .hi{font-size:14px;letter-spacing:.25em;color:var(--muted)}
+  header h1{margin:10px 0 6px;font-size:clamp(30px,5vw,44px);color:var(--navy)}
+  header p{margin:0;color:var(--muted);font-size:16px}
+  main{max-width:1040px;margin:0 auto;padding:16px 20px 80px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+  .card{display:block;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;
+        box-shadow:0 6px 24px rgba(31,42,68,.08);transition:transform .15s,box-shadow .15s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(31,42,68,.14)}
+  .card img{width:100%;aspect-ratio:10/7;object-fit:cover;display:block;background:#e9e5de}
+  .card .body{padding:16px 18px 20px}
+  .tags{display:flex;gap:6px;margin-bottom:8px}
+  .tag{font-size:12px;padding:2px 10px;border-radius:999px;background:#e8edf6;color:#3d5a8a}
+  .card h2{margin:0 0 6px;font-size:20px;color:var(--navy)}
+  .card p{margin:0;font-size:14px;color:var(--muted);line-height:1.6}
+  .soon{display:flex;align-items:center;justify-content:center;min-height:300px;border:2px dashed #d8d2c7;border-radius:16px;color:#a7a194;font-size:15px}
   footer{text-align:center;color:var(--muted);font-size:13px;padding:24px}
 </style>
 </head>
 <body>
 <header>
-  <div class="eyebrow">DREAM RECORD · EPISODE 6</div>
-  <h1>꿈 기록 (6탄)</h1>
-  <p>고1 수학여행, 산골의 공룡 역사관 — 그리고 9년 뒤</p>
-  <p class="q">"우리 둘이 오늘 여기서 만난 건, 정말 우연일까?"</p>
+  <div class="hi">WORKS</div>
+  <h1>ibeomhyeon의 작업실</h1>
+  <p>AI와 함께 만든 웹툰, 게임, 실험들을 모아 두는 곳</p>
 </header>
 
 <main>
-  <section>
-    <h2>이야기</h2>
-    <p>기억을 잃은 채 피폐하게 살아가던 '나'는 여행사 투어로 낡은 공룡 역사관을 찾는다. 처음 보는 곳인데 이상하게 익숙하고, 인파 속에서 머리에 의료기구를 단 한 여자가 '나'를 똑바로 바라보고 있다. 그 순간, 봉인되어 있던 9년 전 수학여행의 기억이 되살아나기 시작한다.</p>
-  </section>
-
-  <section>
-    <h2>톤 구성</h2>
-    <div class="tone">
-      <div class="t1"><b>현재</b>노말 톤 · 기억을 잃은 일상</div>
-      <div class="t2"><b>회상</b>푸른빛 톤 · 수학여행과 폭풍우</div>
-      <div class="t3"><b>정전</b>암흑 · 붉은 섬광</div>
+  <a class="card" href="dream6/">
+    <img src="dream6/assets/thumb.jpg" alt="꿈 기록 6탄 인물관계도 썸네일">
+    <div class="body">
+      <div class="tags"><span class="tag">웹툰</span><span class="tag">테마곡</span></div>
+      <h2>꿈 기록 (6탄)</h2>
+      <p>고1 수학여행, 산골의 공룡 역사관 — 그리고 9년 뒤. 인물관계도와 테마곡 「Blue Room」</p>
     </div>
-  </section>
+  </a>
 
-  <section>
-    <h2>인물관계도</h2>
-    <figure><img src="assets/kkum6_chart.jpg" alt="꿈 기록 6탄 인물관계도: 나, 예진, 동엽, 민하의 관계" loading="lazy"></figure>
-  </section>
-
-  <section>
-    <h2>테마곡 — Blue Room</h2>
-    <div class="music">
-      <audio controls preload="none" src="assets/blue_room.mp3"></audio>
-      <table>
-        <tr><th>구간</th><th>장면</th><th>소리</th></tr>
-        <tr><td>0:00</td><td>현재</td><td>담담한 피아노</td></tr>
-        <tr><td>0:14</td><td>회상</td><td>몽환적인 벨과 신스 패드</td></tr>
-        <tr><td>0:41</td><td>정전</td><td>낮은 드론, 빨라지는 심장박동</td></tr>
-        <tr><td>0:56</td><td>현재로 복귀</td><td>피아노 테마, 해결되지 않는 마지막 화음</td></tr>
-      </table>
-      <p class="note">※ 정전 구간에 둔탁한 효과음이 있어요. 음량에 주의하세요.</p>
-    </div>
-  </section>
+  <div class="soon">다음 작품 준비 중…</div>
 </main>
 
-<footer>꿈 기록 시리즈 · ibeomhyeon</footer>
+<footer>© ibeomhyeon</footer>
 </body>
 </html>
